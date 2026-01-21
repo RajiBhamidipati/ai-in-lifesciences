@@ -1,0 +1,41 @@
+# Node modules
+node_modules/
+package-lock.json
+
+# Environment and credentials
+.env
+.env.local
+.mcp.json
+*.key
+*.pem
+
+# n8n data
+.n8n/
+.n8n-mcp-test/
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# IDE files
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+
+# Logs
+*.log
+logs/
+
+# Temporary files
+tmp/
+temp/
+*.tmp
+
+# Build outputs
+dist/
+build/
+
+# Claude local settings (may contain sensitive data)
+.claude/settings.local.json

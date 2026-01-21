@@ -1,0 +1,25 @@
+{
+  "name": "ai-in-lifesciences-news",
+  "version": "1.0.0",
+  "description": "AI-assisted n8n workflow builder for aggregating AI news in life sciences, with emphasis on PK/PD modeling",
+  "main": "index.js",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "keywords": [
+    "n8n",
+    "life-sciences",
+    "ai",
+    "news-aggregation",
+    "pkpd",
+    "pharmacokinetics",
+    "drug-discovery",
+    "bioinformatics"
+  ],
+  "author": "",
+  "license": "ISC",
+  "type": "commonjs",
+  "dependencies": {
+    "n8n-mcp": "^2.33.2"
+  }
+}
